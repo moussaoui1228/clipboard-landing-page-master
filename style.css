@@ -261,6 +261,42 @@ button:hover {
 
 }
 
+.footer {
+    border : solid 2px red ;
+    display: flex;
+    align-items: center;
+    background-color: rgb(236, 234, 234);
+    text-align: center;
+
+}
+
+.footer-icon img {
+    width : 100px ;
+    height: auto;
+}
+
+.contact {
+    border : solid red 2px ;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+ /*space between itms how to do that */
+.info-1 p {
+    font-weight: 400;
+    color : var(--Dark-gray);
+}
+
+.info-2 p {
+     font-weight: 400;
+    color : var(--Dark-gray);
+}
+
+.info-3 p {
+    font-weight: 400;
+    color : var(--Dark-gray);
+}
 
 
 
