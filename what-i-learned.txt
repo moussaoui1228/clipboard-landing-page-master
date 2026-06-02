@@ -32,3 +32,26 @@ it acts like this
 ```
 
 6-  better to use % then the px this last one exiges a steady measurment never to break however the % is flexible 
+
+7- remeber When you set flex-direction: column:
+
+The Main Axis is vertical (top-to-bottom): So justify-content now controls vertical spacing.
+The Cross Axis is horizontal (left-to-right): So align-items now controls horizontal alignment!
+
+
+8- 
+The Concept: Natural Content Width vs. Equal-Width Columns
+By default, when you put elements inside a Flexbox row, the browser calculates the width of each element based on the content inside it.
+
+The Problem: Look at the paragraphs inside your three columns. The "Create blacklists" paragraph has a lot of words, while the "Sneak preview" paragraph is very short. Because the content lengths are different, the browser makes the "Create blacklists" column very wide, and the "Sneak preview" column narrow. This unevenness is what makes them look completely unaligned!
+The Goal: We want all three columns to have the exact same width, regardless of how much text is inside them.
+Hint 1: Sharing Flex Space Equally
+How can we tell Flexbox that the three children should divide the available width of .supercharge-icons into three equal parts?
+
+What to think about: In Flexbox, child elements have a property called flex which controls how they grow and shrink to share space.
+What to try: Try targeting your three column classes in style.css and setting their flex property to 1. You can group them like this:
+```css
+.blacklist, .text, .preview {
+    flex: 1;
+}```
+This tells the browser: "I want all three columns to grow and share the available space equally (1 part each)."
