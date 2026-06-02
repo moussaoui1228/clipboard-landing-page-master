@@ -64,7 +64,7 @@ button {
     height: 50px;
     border-radius: 30px;
     border : none ;
-    cursor: pointer;
+    cursor: pointer ;
     box-shadow: 1px 2px 2px rgb(90, 88, 88);
 
 }
@@ -169,6 +169,73 @@ button:hover {
     font-size: 1.5rem ;
 }
 
+.supercharge {
+    display :flex ;
+    flex-direction: column;
+    align-items: center;
+    border : red solid 2px ;
+}
+
+
+.supercharge-info {
+    text-align: center;
+    margin: 40px auto;
+    width: 50vw;
+}
+
+.supercharge-info h2 {
+    color : var(--Dark-gray) ;
+    font-size: 1.5rem;
+    margin : 20px ;
+    text-align: center;
+}
+
+.supercharge-icons {
+    border : red solid 2px ;
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    justify-content: center;
+    width: 90%;
+    margin: 50px auto;
+    padding : 20px ;
+    line-height: 30px;
+}
+
+.supercharge-icons p {
+        border : red solid 2px ;
+        margin: auto;
+        width : 85% ;
+    }
+
+
+.supercharge-icons h3 {
+    margin : 30px ;
+    color: var(--Dark-gray);
+    font-size: 1.25rem;
+}
+
+.images {
+    border : red solid 2px ;
+    align-items: center; /*to align the elements in the center */
+    margin: 40px auto;
+}
+
+.images img {
+    margin : 50px ;
+}
+
+/*I struggel to space equally between items in the flex*/
+
+
+
+
+
+
+
+
+
+
 /*if the screen get's smaler then 700px*/ /* let say it is the mobile version*/
 @media (max-width:700px) {
     .buttons {
@@ -202,6 +269,30 @@ button:hover {
     .access-part-info {
         width : 65% ;
         gap : 30px ;
+    }
+
+
+    .supercharge-icons {
+        flex-direction: column;
+        align-items: center ;
+        text-align: center;
+        width: 70%;
+        margin : 60px auto ;
+        gap : 70px ;
+    }
+
+
+    .images {
+        display: flex; 
+        flex-direction: column;
+        width : 60%;
+        margin :100px  auto ;
+        gap : 90px;
+    }
+
+    .images img {
+       width: 40%;
+       margin : 0px ;
     }
 
 }
