@@ -173,7 +173,7 @@ button:hover {
     display :flex ;
     flex-direction: column;
     align-items: center;
-    border : red solid 2px ;
+
 }
 
 
@@ -191,7 +191,6 @@ button:hover {
 }
 
 .supercharge-icons {
-    border : red solid 2px ;
     display: flex;
     flex-direction: row;
     text-align: center;
@@ -200,15 +199,28 @@ button:hover {
     margin: 50px auto;
     padding : 20px ;
     line-height: 30px;
+
 }
 
+
 .supercharge-icons p {
-        border : red solid 2px ;
-        margin: auto;
+        margin: 10px auto; /*If you set the left and right margins to auto, the browser will calculate the remaining 15% of space and divide it equally on the left and right.*/
         width : 85% ;
     }
 
 
+.supercharge-icons img {
+    height: 40px;
+    width: 50px;
+}
+
+.blacklist , .text , .preview {
+    flex : 1 ;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
 .supercharge-icons h3 {
     margin : 30px ;
     color: var(--Dark-gray);
@@ -216,14 +228,15 @@ button:hover {
 }
 
 .images {
-    border : red solid 2px ;
-    align-items: center; /*to align the elements in the center */
+    display: flex;
+    gap :100px ;
+    align-items: center;/*to align the elements in the center */
+    justify-content: center;
+    flex-wrap: wrap;
     margin: 40px auto;
 }
 
-.images img {
-    margin : 50px ;
-}
+
 
 /*I struggel to space equally between items in the flex i used margin but it steals not aligned in the same line */
 
@@ -252,7 +265,6 @@ button:hover {
 
 
 .clipboard {
-    border : solid 2px red ;
     display: flex;
     flex-direction: column;
     align-items: center ;
@@ -262,12 +274,12 @@ button:hover {
 }
 
 .footer {
-    border : solid 2px red ;
     display: flex;
     align-items: center;
+    justify-content:space-around;
     background-color: rgb(236, 234, 234);
     text-align: center;
-
+    padding :20px ;
 }
 
 .footer-icon img {
@@ -275,12 +287,20 @@ button:hover {
     height: auto;
 }
 
+.contact img:hover {
+    opacity: 80%;
+    color:white;
+    transform: scale(1.15); /*loved this one */
+}
+
+.contact a img {
+    transition: transform 0.2s ease;
+}
 .contact {
-    border : solid red 2px ;
     display: flex;
     flex-direction: row;
     align-items: center;
-    justify-content: space-between;
+    gap : 20px ;
 }
  /*space between itms how to do that */
 .info-1 p {
@@ -289,7 +309,7 @@ button:hover {
 }
 
 .info-2 p {
-     font-weight: 400;
+    font-weight: 400;
     color : var(--Dark-gray);
 }
 
@@ -299,11 +319,9 @@ button:hover {
 }
 
 
-
-
-
-
-
+footer {
+    text-align: center;
+}
 
 /*if the screen get's smaler then 700px*/ /* let say it is the mobile version*/
 @media (max-width:700px) {
