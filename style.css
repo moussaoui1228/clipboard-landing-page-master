@@ -321,6 +321,12 @@ button:hover {
 
 footer {
     text-align: center;
+    color : var(--Dark-gray) ;
+    margin: 20px;
+}
+
+footer a:hover {
+    color :hsl(171, 66%, 44%) ;
 }
 
 /*if the screen get's smaler then 700px*/ /* let say it is the mobile version*/
