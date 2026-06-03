@@ -43,25 +43,27 @@ Users should be able to:
 - Mobile-first workflow
 
 ### What I learned
-####1-remember divs are your best freind my dear 
+#### 1-remember divs are your best freind my dear 
 
-####2- this takes the element and spread the space equally between them
+#### 2- this takes the element and spread the space equally between them
  ``` css
   justify-content: space-between ;
 ```
 
-####3-  this is magic it allow to the element to take the heigh view of the screen when there is space is there is not space it will act notmally 
+#### 3-  this is magic it allow to the element to take the heigh view of the screen when there is space is there is not space it will act notmally 
 
 ```css 
 min-height: 100vh;
 ```
 it acts like this
 
-#####On normal and large screens: The browser says: "I must be at least 100% of the viewport height." Since your text and buttons fit easily, the browser stretches .page1 to fill the entire first screen. This pushes .keep-part down below the fold, perfectly out of sight until you scroll!
-#####On extremely short screens: The browser says: "I must be at least 100% of the viewport height, but since the screen is so short and the content is too tall to fit, I will expand vertically to let the content flow naturally." No squishing!
+##### On normal and large screens:
+ The browser says: "I must be at least 100% of the viewport height." Since your text and buttons fit easily, the browser stretches .page1 to fill the entire first screen. This pushes .keep-part down below the fold, perfectly out of sight until you scroll!
+##### On extremely short screens:
+ The browser says: "I must be at least 100% of the viewport height, but since the screen is so short and the content is too tall to fit, I will expand vertically to let the content flow naturally." No squishing!
 
 
-####4- this are you helper to align the elements in a colomn or a row  never forget them
+#### 4- this are you helper to align the elements in a colomn or a row  never forget them
 ```css
     display: flex ;
     flex-direction: column;
@@ -69,20 +71,21 @@ it acts like this
 ```
 
 
-####5- this spreads the margin aqually 
+#### 5- this spreads the margin aqually 
 ```css
     margin : auto ,
 ```
 
-####6-  better to use % then the px this last one exiges a steady measurment never to break however the % is flexible 
+#### 6-  better to use % then the px:
+ this last one exiges a steady measurment never to break however the % is flexible 
 
-####7- remeber When you set flex-direction: column:
+#### 7- remeber When you set flex-direction: column:
 
 The Main Axis is vertical (top-to-bottom): So justify-content now controls vertical spacing.
 The Cross Axis is horizontal (left-to-right): So align-items now controls horizontal alignment!
 
 
-####8- 
+#### 8- 
 The Concept: Natural Content Width vs. Equal-Width Columns
 By default, when you put elements inside a Flexbox row, the browser calculates the width of each element based on the content inside it.
 
