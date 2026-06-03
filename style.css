@@ -19,7 +19,7 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    background-image: url(./images/bg-header-desktop.png);
+    background: linear-gradient(180deg , rgba(255, 255, 255, 0.336) 50% ,rgba(255, 255, 255, 0) ),url(./images/bg-header-desktop.png);
     background-repeat: no-repeat; /*to prevent the photo to repeat*/
     background-size: cover;
     background-position: center;
